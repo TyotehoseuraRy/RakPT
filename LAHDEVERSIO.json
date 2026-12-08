@@ -1,0 +1,13 @@
+{
+  "sovellus": "RakPT – perustutkintojen näyttöarviointi",
+  "paketoitu": "2026-12-07",
+  "lahde": "https://github.com/rokka7854-commits/RakPT",
+  "commit": "554f6ebf745218cff8aa745fdd26ce2127803e00",
+  "commit_aika": "2026-12-03T12:57:03+02:00",
+  "julkaisutapa": "GitHub Pages",
+  "pages_kansio": "/docs",
+  "muutokset": [
+    "Julkaisuhakemistoon sisältyy .nojekyll.",
+    "Lisätty tämä ASENNUS.txt ja LAHDEVERSIO.json; sovelluksen toiminnallisuutta ei muutettu."
+  ]
+}
