@@ -2,7 +2,7 @@
 
 Selainpohjainen näyttöjen arviointisovellus, joka perustuu LogPT-sovellukseen. Alussa valitaan tutkinto ja sen osaamisala tai tutkintonimike. Arviointikohteet ja ammattitaidon osoittamistavat on poimittu käyttäjän toimittamista tutkinnon perusteista.
 
-Sovellus: https://rokka7854-commits.github.io/RakPT/
+
 
 | Tutkinto | Osaamisalat / tutkintonimikkeet | Ammatilliset osat | Määräys |
 | --- | ---: | ---: | --- |
